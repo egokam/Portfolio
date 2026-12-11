@@ -5,7 +5,7 @@
 ### A sleek, modern, and luxurious developer portfolio built with Next.js, featuring immersive animations, premium UI/UX, and exceptional performance.
 
 <p align="center">
-  <img src="https://via.placeholder.com/1200x600/111827/10b981?text=Portfolio+Preview+Image" alt="Portfolio Preview" width="100%">
+  <img src="src/assets/images/portfolio.png" alt="Portfolio Preview" width="100%">
 </p>
 
 ![Next.js](https://img.shields.io/badge/Next.js-14-black?style=for-the-badge&logo=next.js)
