@@ -196,10 +196,10 @@ sudo systemctl reload caddy
 
 # 📸 Preview
 
-> Replace the placeholder image below with an actual screenshot of your portfolio.
+> be productive
 
 <p align="center">
-<img src="https://via.placeholder.com/1400x700/0f172a/10b981?text=Portfolio+Screenshot" width="100%">
+<img src="src/assets/images/portfolio.png" width="100%">
 </p>
 
 ---
